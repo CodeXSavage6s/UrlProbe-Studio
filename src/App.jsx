@@ -3,6 +3,8 @@ import AppLayout from "@/components/layout/AppLayout";
 import Overview from "@/pages/Overview";
 import MetaProbeExtract from "@/pages/MetaProbeExtract";
 import FetchFence from "@/pages/FetchFence";
+import FetchFenceResolver from "@/pages/FetchFenceResolver";
+import FetchFenceEvaluate from "@/pages/FetchFenceEvaluate";
 import Ecosystem from "@/pages/Ecosystem";
 
 // The route table. A library owns a folder of routes (/metaprobe/...), so adding
@@ -19,7 +21,13 @@ export default function App() {
           <Route path="extract" element={<MetaProbeExtract />} />
         </Route>
 
-        <Route path="fetchfence" element={<FetchFence />} />
+        <Route path="fetchfence">
+          <Route index element={<Navigate to="inspect" replace />} />
+          <Route path="inspect" element={<FetchFence />} />
+          <Route path="resolver" element={<FetchFenceResolver />} />
+          <Route path="evaluate" element={<FetchFenceEvaluate />} />
+        </Route>
+
         <Route path="ecosystem" element={<Ecosystem />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>

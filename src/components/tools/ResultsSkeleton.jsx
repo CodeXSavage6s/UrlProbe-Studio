@@ -1,9 +1,9 @@
 import { Skeleton } from "@/components/ui/skeleton";
 import { Card } from "@/components/ui/card";
 
-export default function ResultsSkeleton() {
+export default function ResultsSkeleton({ label = "Extracting metadata" }) {
   return (
-    <div className="space-y-6" role="status" aria-label="Extracting metadata">
+    <div className="space-y-6" role="status" aria-label={label}>
       <Skeleton className="h-6 w-40" />
       {[0, 1].map((i) => (
         <Card key={i} className="space-y-4 p-5">
