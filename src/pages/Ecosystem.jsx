@@ -42,8 +42,8 @@ export default function Ecosystem() {
         />
         <EcosystemDiagram />
         <p className="mt-4 text-sm text-muted-foreground">
-          Not every library is connected to the API yet. Today, MetaProbe is the only one available
-          through Studio.
+          The API exposes selected functionality from each library. Today MetaProbe and FetchFence
+          are both available through Studio.
         </p>
       </section>
     </div>

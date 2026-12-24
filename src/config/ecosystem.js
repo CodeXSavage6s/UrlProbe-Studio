@@ -10,7 +10,7 @@ export const RESOURCES = {
 // One entry per library. Every card, footer link and tool card reads from here.
 //   status: "available" | "development"
 //   github / pypi: a URL string, or null if it does not exist yet
-//   pypiStatus: "coming-soon" shows a label instead of a link
+//   pypiStatus: "coming-soon" shows a label instead of a link (when a package is unpublished)
 export const LIBRARIES = [
   {
     id: "metaprobe",
@@ -29,12 +29,12 @@ export const LIBRARIES = [
     id: "fetchfence",
     name: "FetchFence",
     icon: ShieldCheck,
-    status: "development",
-    shortDescription: "Validate URLs and assess URL safety.",
-    description: "A Python library focused on URL validation and safety checks.",
+    status: "available",
+    shortDescription: "Inspect URL destinations and redirect chains.",
+    description:
+      "A Python library for inspecting URLs, validating destination IPs, and handling redirects. It is experimental: it checks where a URL leads, but it is not yet a complete SSRF protection.",
     toolPath: "/fetchfence",
-    github: null, // TODO: FetchFence repository URL, when it exists
-    pypi: null,
-    pypiStatus: "coming-soon",
+    github: "https://github.com/CodeXSavage6s/fetchfence",
+    pypi: "https://pypi.org/project/fetchfence",
   },
 ];

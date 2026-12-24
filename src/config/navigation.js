@@ -16,7 +16,16 @@ export const navigation = [
         icon: Tags,
         children: [{ title: "Extract metadata", url: "/metaprobe/extract" }],
       },
-      { title: "FetchFence", url: "/fetchfence", icon: ShieldCheck, badge: "Soon" },
+      {
+        title: "FetchFence",
+        url: "/fetchfence",
+        icon: ShieldCheck,
+        children: [
+          { title: "Resolve", url: "/fetchfence/resolver" },
+          { title: "Evaluate", url: "/fetchfence/evaluate" },
+          { title: "Inspect & redirect", url: "/fetchfence/inspect" },
+        ],
+      },
     ],
   },
   {
